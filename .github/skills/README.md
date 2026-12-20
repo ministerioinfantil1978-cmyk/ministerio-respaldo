@@ -10,6 +10,7 @@ Este directorio contiene instrucciones reutilizables para agentes y herramientas
 - [Desarrollo de aplicaciones](./desarrollo-aplicaciones/SKILL.md)
 - [Ministerio Infantil y juegos](./ministerio-infantil-juegos/SKILL.md)
 - [Automatizaciones seguras](./automatizaciones-seguras/SKILL.md)
+- [Integración de transmisiones en vivo](./integracion-transmisiones-en-vivo/SKILL.md)
 
 ## Importante
 Guardar Skills en GitHub crea una biblioteca versionada. No instala automáticamente esas instrucciones en Base44, ElevenLabs, Replit ni en todos los asistentes. Cada herramienta debe admitir el formato o configurarse para leer estas instrucciones.
